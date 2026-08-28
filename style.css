@@ -1,41 +1,38 @@
-body{
-font-family: sans-serif;
-margin-bottom: 0%;
-padding: 20px;
-background-color: #928242;
-color: rgb(3, 13, 145);
-align-items: center;
-}
-img{ 
-    width: 30%;
-    border-radius: 10px;
-}
-h1{ 
-    text-align: center;
-    color: darkgreen;
-}
-
-h2{ 
+    #cabecalho  {
+    background-color: #2c3e50;
+    color: white;
+    padding: 20px;
     text-align: center;
 }
 
-p{
-    margin: auto;
-    text-align: center;
-    font-size: 20px;
-}
-ul{
-    font-size: 24px;
-}
-ol{
-    font-size: 24px;
-}
-a {
-  background-color: #2563eb;
-  color: white;
-  padding: 12px 20px;
-  text-decoration: none;
-  border-radius: 10px;
-  font-size: 18px;
+
+#secao {
+    display: flex;
+    padding: 20px;
 }
 
+#menu {
+    width: 200px;
+    background-color: #ecf0f1;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: px rgba(0,0,0,0.1)
+}
+#menu ul {
+list-style-type: circle;
+}
+#menu li {
+    margin-bottom: 10px;
+}
+#curiosidades {
+    text-align: center;
+    flex: 1;
+    background-color: white;
+    margin-left: 20px;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow:0 0 5px rgba(0,0,0,0.1);
+}
+h3{
+    text-align: center;
+}
